@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"> <!--Declaramos el tipo de documento y establecemos el idioma-->
+
+<head>
+    <meta charset="'UTF-8">
+    <meta name="viewport" content="width-device-width, initial-scale-1.0"> <!-- Permite que el diseo sea responsive-->
+    <title>Agenda de contactos</title>
+    <link rel="stylesheet" href="style.css">
+    <!--Incluye la hoja de estilo externa, para definir el diseño-->
+
+</head>
+<body>
+    <div class="container">
+        <h1>Agenda de contactos</h1> <!--Titulos de la pagina-->
+        <form id="contact-form">
+            <input type="'text" id="name" placeholder="Nombre" required>
+            <input type="email" id="email" placeholder="Correo Electronico" required>
+            <input type="text" id="phone" placeholder="Telefono" required>
+            <button type="submit">Agregar contacto</button>
+        </form>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th> <!--Columna para el nombre del contacto-->
+                    <th>Correo</th>
+                    <th>Telefono</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="contacts-table"></tbody>
+        </table>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
+
+
+
+
+
